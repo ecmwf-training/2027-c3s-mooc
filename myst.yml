@@ -6,49 +6,25 @@ extends:
   - branding/c3s.yml
 
 project:
-  title: ECMWF Training Template
+  title: "Notebooks for Understanding Climate Data"
   license: Apache-2.0
   open_access: true
   exclude:
     - developer/*
-  github: ecmwf-training/jupyter-template
-  thebe:
-    binder:
-      repo: ecmwf-training/jupyter-template
-      provider: github
-      url: https://mybinder.org
-      ref: main
-  exports:
-    - format: pdf
-      template: plain_latex_book
-      output: exports/book.pdf
+  github: ecmwf-training/2027-c3s-mooc
+  # No `thebe`/Binder block on purpose: learners run the notebooks in Google Colab
+  # (badge at the top of each notebook). The book shows only the solved notebooks
+  # with their saved outputs; nothing is executed when the book is built.
   toc:
     - file: content/index.md
-    - title: Tutorials
-      file: content/tutorials/index.md
+    - title: "Module 8: Advanced use of climate data and C3S tools"
       children:
-        - file: content/tutorials/submodules.md
-    - title: How-to
-      file: content/howto/index.md
-      children:
-        - file: content/howto/setup-book.md
-        - file: content/howto/review-book.md
-    - title: Explanation
-      file: content/explanation/index.md
-      children:
-        - file: content/explanation/diataxis.md
-        - file: content/explanation/submodules.md
-    - title: Reference
-      file: content/reference/index.md
-      children:
-        - title: Notebook Template
-          file: content/reference/template-notebook.ipynb
-        - title: Best Practices
-          file: content/reference/best-practices.md
-        - title: Quality Assurance
-          file: content/reference/quality-assurance.md
-        - title: Useful Links
-          file: content/reference/useful-links.md
+        - title: Monthly temperature thresholds from ERA5
+          file: content/module-8/temperature_monthly_thresholds_climatology_solved.ipynb
+        - title: Zimbabwe droughts and maize
+          file: content/module-8/zimbabwe_drought_maize_food_security_solved.ipynb
+        - title: Fire Weather Index for the European State of the Climate
+          file: content/module-8/visualising-fwi-for-esotc_solved.ipynb
 
 site:
   template: book-theme

@@ -1,42 +1,36 @@
-# ECMWF Jupyter Book template
+# Understanding Climate Data: notebooks
 
-This repository provides a **ready-to-use template** for creating and maintaining **Jupyter Books**
-for learning, training, and technical documentation in C3S/CAMS projects implemented by ECMWF.
+This book contains the Jupyter notebooks of the [Understanding Climate Data](https://climate.copernicus.eu/online-course-understanding-climate-data) online course of the Copernicus Climate Change Service (C3S). The notebooks support the learning in the course, so enrol in the course for the context of each exercise.
 
-It serves two purposes:
+## How to use the notebooks
 
-1. **Help you get started quickly.**
-    The template gives you a clear structure and consistent styling, so you can focus on your content.
-2. **Guide you along the way.**
-    It also documents recommended practices, helping you avoid rework later during reviews and publication.
+Each notebook comes in two versions:
 
-In short, the template saves time twice: first by accelerating the initial setup, and later by reducing review cycles and fixes.
+- **Solved version (this book).** All the code has already been run, so you can read the code, the explanations and the outputs (figures, tables and printed results) together, without running anything.
+- **Original version (Google Colab).** To run the code yourself, click the **Open in Colab** badge at the top of each notebook. You only need a free Google account. To keep your own changes, use **File > Save a copy in Drive** once the notebook is open in Colab.
 
+Most notebooks download data from the Copernicus data stores, such as the [Climate Data Store (CDS)](https://cds.climate.copernicus.eu). For these you need a free ECMWF account and must accept the licence of each dataset. Each notebook explains the steps in its *Before you start* section.
+
+## Module 8: Advanced use of climate data and C3S tools
 
 ::::{grid} 1 1 2 3
 
 :::{card}
-:header: Get started
-:link: ./howto/setup-book
-Follow step-by-step instructions to set up your Jupyter Book.
+:header: Monthly temperature thresholds from ERA5
+:link: ./module-8/temperature_monthly_thresholds_climatology_solved.ipynb
+Count frost days, summer days and tropical nights at a location of your choice with ERA5 data.
 :::
 
 :::{card}
-:header: Notebook template
-:link: ./reference/template-notebook
-Start from a minimal notebook template that already follows best practices.
+:header: Zimbabwe droughts and maize
+:link: ./module-8/zimbabwe_drought_maize_food_security_solved.ipynb
+Link a C3S drought indicator to maize production, trade and prices in Zimbabwe in 2015/16 and 2023/24.
 :::
 
 :::{card}
-:header: Best practices
-:link: ./reference/best-practices
-Learn how to develop clear and review-ready notebooks.
+:header: Fire Weather Index for the European State of the Climate
+:link: ./module-8/visualising-fwi-for-esotc_solved.ipynb
+Map and compare the number of days with high fire danger in 2022 with the 2016–2020 reference period over Europe.
 :::
 
 ::::
-
-
-:::{note} 
-This documentation is organised using the [Diátaxis framework](./explanation/diataxis.md).
-We recommend using the same approach when structuring your own project’s Jupyter Book.
-:::
