@@ -1,8 +1,22 @@
+# Python environment to run the notebooks locally (on Google Colab, each
+# notebook installs what it needs in its first code cell).
+name: c3s-mooc
+channels:
+  - conda-forge
 dependencies:
-  - cdsapi
+  - python=3.12
+  - cdsapi>=0.7.0
+  - earthkit-data
   - numpy
-  - netCDF4
+  - pandas
+  - scipy
   - xarray
+  - dask
+  - netCDF4
   - matplotlib
   - cartopy
+  - geopandas
+  - regionmask
+  - requests
+  - jupyterlab
   - jupyterlab-myst
